@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio Pro",
+  "description": "A premium personal portfolio with a secure admin dashboard, rich interactive project filtering, certifications, active blogs, feedback messages, and customized dark/light mode designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
